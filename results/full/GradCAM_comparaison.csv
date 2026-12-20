@@ -1,0 +1,13 @@
+id,modele,cible,prediction,score_prediction,score_cible,carte_nulle
+Forest_100.tif,CNN,Forest,Forest,0.5831309,0.5831309,False
+SeaLake_1023.tif,CNN,SeaLake,SeaLake,0.82218945,0.82218945,False
+Residential_1003.tif,CNN,Residential,Residential,0.46182653,0.46182653,False
+AnnualCrop_1002.tif,CNN,AnnualCrop,River,0.3580517,0.25502044,False
+Forest_100.tif,ResNet50,Forest,Forest,0.99795973,0.99795973,False
+SeaLake_1023.tif,ResNet50,SeaLake,SeaLake,0.9997526,0.9997526,False
+Residential_1003.tif,ResNet50,Residential,Residential,0.98844904,0.98844904,False
+AnnualCrop_1002.tif,ResNet50,AnnualCrop,AnnualCrop,0.9981481,0.9981481,False
+Forest_100.tif,EfficientNet,Forest,Forest,1.0,1.0,False
+SeaLake_1023.tif,EfficientNet,SeaLake,SeaLake,1.0,1.0,False
+Residential_1003.tif,EfficientNet,Residential,Residential,0.9995167,0.9995167,False
+AnnualCrop_1002.tif,EfficientNet,AnnualCrop,AnnualCrop,0.91875076,0.91875076,False

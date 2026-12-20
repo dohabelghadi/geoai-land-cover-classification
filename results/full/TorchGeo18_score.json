@@ -1,0 +1,48 @@
+{
+  "name": "TorchGeo18",
+  "arch": "resnet18",
+  "channels": 3,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 224,
+  "lr": 0.0001,
+  "epoch": 10,
+  "val_f1": 0.9805037256829225,
+  "loss": 0.06400913547621005,
+  "accuracy": 0.9774074074074074,
+  "f1": 0.9771739557589942,
+  "precision": 0.978329370497643,
+  "recall": 0.9764335704494865,
+  "train_val_s": 303.66588674800005,
+  "ms_image": 1.0506345374992065,
+  "params": 11181642,
+  "peak_MiB": 594.80810546875,
+  "MB": 44.807179,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  ]
+}

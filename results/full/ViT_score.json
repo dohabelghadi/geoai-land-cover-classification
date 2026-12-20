@@ -1,0 +1,48 @@
+{
+  "name": "ViT",
+  "arch": "vit_tiny_patch16_224",
+  "channels": 3,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 224,
+  "lr": 0.0001,
+  "epoch": 7,
+  "val_f1": 0.9814763832953444,
+  "loss": 0.0639416601481261,
+  "accuracy": 0.9801851851851852,
+  "f1": 0.9794442982100872,
+  "precision": 0.9795267448000187,
+  "recall": 0.9796471708985937,
+  "train_val_s": 270.82217513699993,
+  "ms_image": 1.1979680624996547,
+  "params": 5526346,
+  "peak_MiB": 630.6962890625,
+  "MB": 22.153751,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  ]
+}

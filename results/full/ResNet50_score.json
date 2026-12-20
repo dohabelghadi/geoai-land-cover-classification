@@ -1,0 +1,48 @@
+{
+  "name": "ResNet50",
+  "arch": "resnet50",
+  "channels": 3,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 224,
+  "lr": 0.0001,
+  "epoch": 3,
+  "val_f1": 0.9821490656404512,
+  "loss": 0.06083004783632027,
+  "accuracy": 0.9803703703703703,
+  "f1": 0.980002764097263,
+  "precision": 0.9805408431975737,
+  "recall": 0.9795469073983927,
+  "train_val_s": 451.37964160700005,
+  "ms_image": 3.41470235312471,
+  "params": 23528522,
+  "peak_MiB": 1713.77978515625,
+  "MB": 94.434885,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  ]
+}

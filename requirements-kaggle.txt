@@ -1,0 +1,13 @@
+# Kaggle GPU runtime: keep its matched torch + torchvision installation.
+# Historical versions are recorded in results/full/config.json.
+lightning
+torchgeo==0.7.1
+timm>=1.0
+rasterio
+ultralytics>=8.3,<9
+pystac-client
+planetary-computer
+folium
+torchinfo
+termcolor
+# The notebook installs geoai-py==0.39.0 separately with --no-deps.

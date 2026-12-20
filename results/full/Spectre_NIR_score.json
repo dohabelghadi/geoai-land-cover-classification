@@ -1,0 +1,50 @@
+{
+  "name": "Spectre_NIR",
+  "arch": "cnn",
+  "channels": 4,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 64,
+  "lr": 0.001,
+  "epoch": 11,
+  "val_f1": 0.8747865216306833,
+  "loss": 0.37603756129741667,
+  "accuracy": 0.88,
+  "f1": 0.8764403145079503,
+  "precision": 0.8787488350146324,
+  "recall": 0.8779262937430492,
+  "train_val_s": 50.4476174829997,
+  "ms_image": 0.030432924999956867,
+  "params": 5562,
+  "peak_MiB": 61.58984375,
+  "MB": 0.025477,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      947.626220703125,
+      1042.9298095703125,
+      1118.2440185546875,
+      2296.826171875
+    ],
+    [
+      593.7505493164062,
+      395.0924987792969,
+      333.0077819824219,
+      1117.981689453125
+    ]
+  ]
+}

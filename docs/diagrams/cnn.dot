@@ -1,0 +1,16 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="#F7FAFC",pad=.3,nodesep=.34,ranksep=.5,fontname="DejaVu Sans",label="Custom CNN | Exact network architecture",labelloc=t,fontsize=23,fontcolor="#162C45"];
+ node [shape=box,style="filled,rounded",color="#A8C4D5",fillcolor="#FFFFFF",fontname="DejaVu Sans",fontsize=11,fontcolor="#162C45",margin=".14,.14"];
+ edge [color="#577C93",penwidth=1.5,arrowsize=.7];
+ input [label="Input\nC × 64 × 64\nC = 3 / 4 / 5 / 13",fillcolor="#DBEAF7"];
+ conv1 [label="Conv2d C → 16\n3×3 · stride 1 · pad 1\nReLU\n16 × 64 × 64"];
+ pool1 [label="MaxPool 2×2\n16 × 32 × 32",fillcolor="#E1F1ED"];
+ conv2 [label="Conv2d 16 → 32\n3×3 · stride 1 · pad 1\nReLU\n32 × 32 × 32"];
+ pool2 [label="MaxPool 2×2\n32 × 16 × 16",fillcolor="#E1F1ED"];
+ gap [label="Global average pooling\nMean across H, W\n32 values"];
+ fc [label="Linear 32 → K\nK = 10 (or 3 demo)\nLogits",fillcolor="#DBEAF7"];
+ soft [label="Inference: softmax\nClass probabilities\nArgmax",fillcolor="#E1F1ED"];
+ {rank=same; input; conv1; pool1; conv2}
+ {rank=same; soft; fc; gap; pool2}
+ input -> conv1 -> pool1 -> conv2 -> pool2 -> gap -> fc -> soft;
+}

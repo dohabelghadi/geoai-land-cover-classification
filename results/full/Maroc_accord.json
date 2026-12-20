@@ -1,0 +1,18 @@
+{
+  "modele": "ResNet50",
+  "accord": 0.03643724696356275,
+  "tuiles": 247,
+  "legende": {
+    "0": "AnnualCrop",
+    "1": "Forest",
+    "2": "HerbaceousVegetation",
+    "3": "Highway",
+    "4": "Industrial",
+    "5": "Pasture",
+    "6": "PermanentCrop",
+    "7": "Residential",
+    "8": "River",
+    "9": "SeaLake"
+  },
+  "nodata": 255
+}

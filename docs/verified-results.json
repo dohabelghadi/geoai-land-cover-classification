@@ -1,0 +1,172 @@
+{
+  "tiles": 27000,
+  "split_counts": {
+    "train": 16200,
+    "val": 5400,
+    "test": 5400
+  },
+  "experiments": 17,
+  "prediction_rows": 86535,
+  "metrics": [
+    {
+      "name": "CNN",
+      "n_test": 5400,
+      "accuracy": 0.7542592592592593,
+      "precision": 0.7466623117860586,
+      "recall": 0.7510177829711069,
+      "f1": 0.7458779982897725,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Demo",
+      "n_test": 135,
+      "accuracy": 0.837037037037037,
+      "precision": 0.8401206636500754,
+      "recall": 0.837037037037037,
+      "f1": 0.8363095238095237,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "EfficientNet",
+      "n_test": 5400,
+      "accuracy": 0.9807407407407407,
+      "precision": 0.9809073465910501,
+      "recall": 0.9797861409351999,
+      "f1": 0.9802982982809402,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "GeoAI18",
+      "n_test": 5400,
+      "accuracy": 0.9774074074074074,
+      "precision": 0.978329370497643,
+      "recall": 0.9764335704494865,
+      "f1": 0.9771739557589942,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "RF_13",
+      "n_test": 5400,
+      "accuracy": 0.8914814814814814,
+      "precision": 0.8864712564648924,
+      "recall": 0.887838130809015,
+      "f1": 0.8865208341021029,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "RF_13_indices",
+      "n_test": 5400,
+      "accuracy": 0.9022222222222223,
+      "precision": 0.8980334241893211,
+      "recall": 0.8982618940930408,
+      "f1": 0.8979252370920164,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "RF_RGB",
+      "n_test": 5400,
+      "accuracy": 0.7657407407407407,
+      "precision": 0.755645312554033,
+      "recall": 0.7606967816741103,
+      "f1": 0.7556749563145122,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "ResNet50",
+      "n_test": 5400,
+      "accuracy": 0.9803703703703703,
+      "precision": 0.9805408431975738,
+      "recall": 0.9795469073983927,
+      "f1": 0.980002764097263,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Spectre_ALL",
+      "n_test": 5400,
+      "accuracy": 0.8966666666666666,
+      "precision": 0.8953168012726008,
+      "recall": 0.8917207974053041,
+      "f1": 0.8926014654305563,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Spectre_NDVI",
+      "n_test": 5400,
+      "accuracy": 0.8677777777777778,
+      "precision": 0.8671652174863105,
+      "recall": 0.8650521901571325,
+      "f1": 0.8633094453539718,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Spectre_NIR",
+      "n_test": 5400,
+      "accuracy": 0.88,
+      "precision": 0.8787488350146324,
+      "recall": 0.8779262937430492,
+      "f1": 0.8764403145079503,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Spectre_RGB",
+      "n_test": 5400,
+      "accuracy": 0.7744444444444445,
+      "precision": 0.764037927843191,
+      "recall": 0.7662375964469474,
+      "f1": 0.7626516959162138,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Split_aleatoire",
+      "n_test": 5400,
+      "accuracy": 0.7903703703703704,
+      "precision": 0.7239349528010419,
+      "recall": 0.7554255772102383,
+      "f1": 0.7260860914000986,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "Split_spatial",
+      "n_test": 5400,
+      "accuracy": 0.515,
+      "precision": 0.48007713779775874,
+      "recall": 0.5417173046356966,
+      "f1": 0.4655448413458819,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "TorchGeo18",
+      "n_test": 5400,
+      "accuracy": 0.9774074074074074,
+      "precision": 0.978329370497643,
+      "recall": 0.9764335704494865,
+      "f1": 0.9771739557589942,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "ViT",
+      "n_test": 5400,
+      "accuracy": 0.9801851851851852,
+      "precision": 0.9795267448000187,
+      "recall": 0.9796471708985937,
+      "f1": 0.9794442982100872,
+      "argmax_ties_after_csv": 0
+    },
+    {
+      "name": "YOLOcls",
+      "n_test": 5400,
+      "accuracy": 0.9827777777777778,
+      "precision": 0.9830799638930363,
+      "recall": 0.982217525607302,
+      "f1": 0.9825854304979147,
+      "argmax_ties_after_csv": 0
+    }
+  ],
+  "reader_predictions_byte_identical": true,
+  "casablanca": {
+    "model": "ResNet50",
+    "matched": 9,
+    "valid_tiles": 247,
+    "agreement": 0.03643724696356275
+  }
+}

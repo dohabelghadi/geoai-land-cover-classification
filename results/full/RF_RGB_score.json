@@ -1,0 +1,24 @@
+{
+  "name": "RF_RGB",
+  "arch": "RandomForest",
+  "epoch": null,
+  "val_f1": 0.748384325550751,
+  "accuracy": 0.7657407407407407,
+  "f1": 0.7556749563145122,
+  "precision": 0.755645312554033,
+  "recall": 0.7606967816741103,
+  "train_val_s": 5.672004936000121,
+  "ms_image": 0.021320974259213945,
+  "params": null,
+  "MB": 22.607522,
+  "peak_MiB": null,
+  "trees": 200,
+  "features": [
+    "R_moy",
+    "V_moy",
+    "B_moy",
+    "R_std",
+    "V_std",
+    "B_std"
+  ]
+}

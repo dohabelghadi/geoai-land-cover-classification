@@ -1,0 +1,48 @@
+{
+  "name": "CNN",
+  "arch": "cnn",
+  "channels": 3,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 64,
+  "lr": 0.001,
+  "epoch": 9,
+  "val_f1": 0.7402797968707112,
+  "loss": 0.7089729699382076,
+  "accuracy": 0.7542592592592593,
+  "f1": 0.7458779982897725,
+  "precision": 0.7466623117860586,
+  "recall": 0.751017782971107,
+  "train_val_s": 49.74211956199997,
+  "ms_image": 0.028909215625105844,
+  "params": 5418,
+  "peak_MiB": 35.35888671875,
+  "MB": 0.024485,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#F7FAFC", pad=.35, nodesep=.40, ranksep=.58, fontname="DejaVu Sans", label="GeoAI | End-to-end experiment architecture", labelloc=t, fontsize=24, fontcolor="#162C45"];
+  node [shape=box, style="rounded,filled", color="#CFDFE9", fontname="DejaVu Sans", fontsize=11, margin=".18,.14", fillcolor="#FFFFFF", fontcolor="#162C45"];
+  edge [color="#68849A", arrowsize=.7, penwidth=1.55, fontname="DejaVu Sans", fontsize=9, fontcolor="#456678"];
+  source [label="EUROSAT • 27,000 labeled tiles\n10 classes · 13 Sentinel-2 bands · 64 × 64", fillcolor="#DBEAF7", color="#9BB9D4"];
+  load [label="TorchGeo EuroSAT / EuroSATSpatial\nUnique tile IDs · train / val / test manifests"];
+  cache [label="Aligned spectral cube (uint16 memmap)\n13 × 64 × 64 per tile · RGB quantization / raw spectral statistics", fillcolor="#E1F1ED", color="#9FCAC1"];
+  rgb [label="RGB reader paths\nTorchGeo cache → RGB8\nPNG → GeoAI ImageDataset"];
+  spec [label="Spectral CNN inputs\nRGB / RGB+NIR / RGB+NIR+NDVI / 13 bands\nTrain-only per-channel mean/std"];
+  rf [label="Random Forest features\nMean + std per channel\n6 / 26 / 32 scalar features"];
+  spatial [label="Matched partition study\nReshuffle within class vs EuroSATSpatial\nSame CNN / counts; different test images"];
+  train [label="Deep learning benchmarks\nCNN · ResNet50 · EfficientNet-B0 · ViT-Tiny · YOLO11n-cls\nResNet18 reader comparison", fillcolor="#DCEFFB",color="#9BB9D4"];
+  classic [label="Classical ML\n200-tree Random Forest\nRGB / 13 bands / 13 + 3 indices",fillcolor="#DCEFFB",color="#9BB9D4"];
+  val [label="Validation macro-F1 → checkpoint selection\nCross-entropy + AdamW · early stopping (patience 3)",fillcolor="#E4F3EB",color="#95C3AA"];
+  test [label="Held-out test predictions\nAccuracy · macro precision / recall / F1 · confusion matrix\nLatency / size / peak GPU memory (where measured)",fillcolor="#E4F3EB",color="#95C3AA"];
+  explain [label="Interpretability\nConv filter/ReLU · Grad-CAM\nNDVI / NDWI / NDBI"];
+  map [label="Casablanca transfer\nValidation-selected ResNet50\nSentinel-2 vs Landsat-9 · agreement only"];
+  detect [label="Separate aerial OBB illustration\nDOTA8 · pretrained YOLO11n-OBB\nNo detector training or mAP"];
+  result [label="Archived evidence / portfolio verification\nCSV predictions + score JSON + figures + geospatial rasters\nOffline metric reconciliation / GitHub Actions",fillcolor="#D9E4F4",color="#97B2D2"];
+  source -> load -> cache;
+  cache -> {rgb spec rf spatial};
+  {rank=same; rgb spec rf spatial}
+  rgb -> train; spec -> train; spatial -> train;
+  rf -> classic;
+  {rank=same; train classic}
+  train -> val; classic -> test;
+  val -> test; test -> explain; val -> map;
+  {rank=same; explain map detect}
+  explain -> result; map -> result; detect -> result; test -> result;
+}

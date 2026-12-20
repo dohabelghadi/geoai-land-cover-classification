@@ -1,0 +1,15 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="#F7FAFC",pad=.3,nodesep=.55,ranksep=.55,fontname="DejaVu Sans",label="Casablanca | Unlabelled cross-sensor transfer protocol",labelloc=t,fontsize=23,fontcolor="#162C45"];
+ node [shape=box,style="filled,rounded",color="#AEC6D9",fillcolor="#FFFFFF",fontname="DejaVu Sans",fontsize=11,fontcolor="#162C45",margin=".16,.14"];
+ edge [color="#577C93",penwidth=1.5,arrowsize=.7];
+ stac [label="Public STAC search • Casablanca\nPairs selected by cloud cover and temporal proximity",fillcolor="#DCEAF7"];
+ s [label="Sentinel-2 L2A • 14 Jul 2024\n10 m RGB + SCL\nScale and offset → reflectance; mask SCL"];
+ l [label="Landsat-9 L2 • 14 Jul 2024\n30 m RGB + QA_PIXEL\nScale and offset → reflectance; mask QA"];
+ common [label="Reproject onto EPSG:32629\n10 m target grid, 1024 × 1024\nBilinear RGB, nearest QA\nCommon validity threshold ≥ 95% per tile",fillcolor="#E1F1ED"];
+ tile [label="16 × 16 non-overlapping tiles\n64×64 target pixels = 640×640 m\n247 jointly valid of 256 candidates"];
+ net [label="ResNet50 selected by validation F1\nRGB preprocessing → 224×224 input\n10 EuroSAT class probabilities",fillcolor="#DCEAF7"];
+ out [label="Two predicted class grids\nGeoTIFF 16×16, 640 m pixel, nodata 255\nFolium map and CSV labels/max scores"];
+ limit [label="9 matching labels / 247 valid tiles = 3.64% agreement\nNo Moroccan reference labels; NOT accuracy\nDomain shift, resolution, radiometry and calibration limitations",fillcolor="#FFF1D9",color="#CBA76A"];
+ stac -> {s l}; {rank=same; s l}
+ s -> common; l -> common; common -> tile -> net -> out -> limit;
+}

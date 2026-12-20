@@ -1,0 +1,10 @@
+id,classe,indice,moyenne,valides
+Forest_100.tif,Forest,NDVI,0.66984534,4096
+Forest_100.tif,Forest,NDWI,-0.5104119,4096
+Forest_100.tif,Forest,NDBI,-0.26639295,4096
+SeaLake_1023.tif,SeaLake,NDVI,-0.21999519,4096
+SeaLake_1023.tif,SeaLake,NDWI,0.4917925,4096
+SeaLake_1023.tif,SeaLake,NDBI,-0.65097547,4096
+Residential_1003.tif,Residential,NDVI,0.4419098,4096
+Residential_1003.tif,Residential,NDWI,-0.30442244,4096
+Residential_1003.tif,Residential,NDBI,-0.219393,4096

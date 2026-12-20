@@ -1,0 +1,48 @@
+{
+  "name": "Spectre_RGB",
+  "arch": "cnn",
+  "channels": 3,
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "size": 64,
+  "lr": 0.001,
+  "epoch": 10,
+  "val_f1": 0.761026772756688,
+  "loss": 0.6369892420371374,
+  "accuracy": 0.7744444444444445,
+  "f1": 0.7626516959162138,
+  "precision": 0.764037927843191,
+  "recall": 0.7662375964469474,
+  "train_val_s": 45.928825125,
+  "ms_image": 0.02816860937571164,
+  "params": 5418,
+  "peak_MiB": 61.087890625,
+  "MB": 0.024901,
+  "counts": [
+    16200,
+    5400,
+    5400
+  ],
+  "normalisation": [
+    [
+      947.626220703125,
+      1042.9298095703125,
+      1118.2440185546875
+    ],
+    [
+      593.7505493164062,
+      395.0924987792969,
+      333.0077819824219
+    ]
+  ]
+}
